@@ -81,7 +81,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Yusuf5426">
+<a href="https://github.com/Yusuf5426/instaload">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yusuf5426&repo=instaload&theme=synthwave&hide_border=true&bg_color=0d0221"/>
 </a>
 
@@ -89,11 +89,11 @@
 
 | Project | Description | Technology |
 |---|---|---|
-| KYZEN AI | AI-powered assistant | Node.js, AI, Sarvam |
-| KYZEN Control | Android device management | Kotlin, Firebase |
-| Nexvora | Modern tech blog | Next.js, Sanity |
-| InstaLoad | Media downloader | Next.js, Express |
-| TeleLoad | Telegram file downloader | Node.js |
+| [KYZEN AI](https://github.com/Yusuf5426/Kyzen) | AI-powered assistant | Node.js, AI, Sarvam |
+| [KYZEN Control](https://github.com/Yusuf5426/Kyzen) | Android device management | Kotlin, Firebase |
+| [Nexvora](https://github.com/Yusuf5426/Nexvoras-next-website) | Modern tech blog | Next.js, Sanity |
+| [InstaLoad](https://github.com/Yusuf5426/instaload) | Media downloader | Next.js, Express |
+| [TeleLoad](https://github.com/Yusuf5426/-teleload-backend) | Telegram file downloader | Node.js |
 
 ---
 
